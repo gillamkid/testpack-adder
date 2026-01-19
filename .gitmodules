@@ -1,0 +1,3 @@
+[submodule "submodules/tinySubmodule"]
+	path = submodules/tinySubmodule
+	url = https://github.com/cpm-cmake/testpack-adder
